@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    line-height: 1.5;
+    font-family: candara light;
+    box-sizing: border-box;
+    text-align: calc(center);
+    background-color: aliceblue;
+    line-height-step: 2.5px;
+    background-position-x: center;
+
+
+}
+.logo img{
+    width: 200px;
+    height: 200px;
+
+}
+.banner video{
+    width: 660px;px ;
+    object-fit: cover;
+    object-position: 0;
+    height: 450px;
+}
+.text h3{
+    padding:20px,0,20px,0 ;
+    font-size: 50px;
+}
+.slogan footer{
+    width: 60%;
+    font-size: 20px;
+    font-weight: bold;
+    margin:center;
+    text-align: center;
+    
+}
+.picture img{
+    width: 500px;
+    height: 300px;
+}
+
+.picture{
+    display: flex;
+    align-items: center;
+}
+.button{
+    color: aqua;
+}
+
+.button Submit {
+    color:green;
+    display: center;
+    
+} 
+    
+    .section image Type{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        justify-self: center;
+        gap: 30px;
+        height: 20px;
+        width: 20px;
+        display: flex;
+
+    }
+    .section  input,.statement 1, .statement 2{
+        display: flex;
+        width: 10px;
+        height: 20px;
+
+
+    }
